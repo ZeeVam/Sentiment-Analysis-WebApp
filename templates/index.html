@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Sentiment Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  </head>
+  <body>
+    <div class="content-box">
+        <h1>AI Sentiment Analyzer</h1>
+        <form action="/predict" method="post">
+          <div>
+            <label for="reviewText">Input Text:</label>
+            <textarea name="text" id="reviewText" rows="6"></textarea>
+          </div>
+          <button type="submit">Analyze Sentiment</button>
+        </form>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Analysis Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  </head>
+  <body>
+    <div class="content-box">
+        <h1>Analysis Result</h1>
+        <p><strong>Original Text:</strong></p>
+        <p><em>"{{ review_text }}"</em></p>
+        <hr>
+        <p><strong>Predicted Sentiment:</strong></p>
+        {% if prediction == 'Positive' %}
+            <h2 class="result-text text-positive">{{ prediction }}</h2>
+        {% else %}
+            <h2 class="result-text text-negative">{{ prediction }}</h2>
+        {% endif %}
+        <a href="/" class="btn">Analyze Again</a>
+    </div>
+  </body>
+</html>
